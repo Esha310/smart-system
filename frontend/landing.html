@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Authentication System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="landing-page">
+  <!-- Navigation -->
+  <nav class="landing-nav">
+    <div class="nav-brand">
+      <i class="fas fa-shield-alt"></i>
+      <span>SmartAuth</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="index.html" class="nav-cta">Login</a></li>
+    </ul>
+    <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-animation">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-bolt"></i> Next-Gen Security Platform
+      </div>
+      <h1 class="hero-title">
+        <span class="gradient-text">Smart Authentication</span><br>
+        System
+      </h1>
+      <p class="hero-subtitle">
+        Advanced anomaly detection, real-time risk analysis, and intelligent access control 
+        powered by machine learning algorithms for enterprise-grade security.
+      </p>
+      <div class="hero-buttons">
+        <a href="index.html" class="btn-primary">
+          <i class="fas fa-sign-in-alt"></i> Access Dashboard
+        </a>
+        <a href="#features" class="btn-secondary">
+          <i class="fas fa-play-circle"></i> Explore Features
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number" data-target="99.9">0</span>%
+          <span class="stat-label">Uptime</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="500">0</span>+
+          <span class="stat-label">Threats Blocked</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="50">0</span>ms
+          <span class="stat-label">Response Time</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-target="24">0</span>/7
+          <span class="stat-label">Monitoring</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="security-card">
+        <div class="card-header">
+          <i class="fas fa-lock"></i>
+          <span>Secure Session</span>
+          <div class="status-dot active"></div>
+        </div>
+        <div class="card-body">
+          <div class="security-ring">
+            <svg viewBox="0 0 100 100">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-progress" cx="50" cy="50" r="40" />
+            </svg>
+            <div class="ring-text">
+              <span class="ring-value">98</span>
+              <span class="ring-label">Secure</span>
+            </div>
+          </div>
+          <div class="security-metrics">
+            <div class="metric">
+              <i class="fas fa-check-circle"></i>
+              <span>2FA Enabled</span>
+            </div>
+            <div class="metric">
+              <i class="fas fa-fingerprint"></i>
+              <span>Biometric Active</span>
+            </div>
+            <div class="metric">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Location Verified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features-section">
+    <div class="section-header">
+      <span class="section-badge">Core Capabilities</span>
+      <h2>Powerful Security Features</h2>
+      <p>Comprehensive authentication and threat detection system</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+        <h3>Multi-Factor Authentication</h3>
+        <p>Layered security with biometric, OTP, and hardware key support for maximum protection.</p>
+        <div class="feature-hover"></div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-brain"></i>
+        </div>
+        <h3>Anomaly Detection</h3>
+        <p>AI-powered behavioral analysis detects impossible travel, device changes, and suspicious patterns.</p>
+        <div class="feature-hover"></div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>Risk Scoring</h3>
+        <p>Real-time risk assessment with dynamic scoring from 0-100 based on multiple threat vectors.</p>
+        <div class="feature-hover"></div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-globe"></i>
+        </div>
+        <h3>Geo-Location Tracking</h3>
+        <p>Track login locations worldwide with IP analysis and geofencing capabilities.</p>
+        <div class="feature-hover"></div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-bell"></i>
+        </div>
+        <h3>Instant Alerts</h3>
+        <p>Automated notifications for high-risk events with severity classification and response protocols.</p>
+        <div class="feature-hover"></div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-history"></i>
+        </div>
+        <h3>Audit Trail</h3>
+        <p>Complete activity logging with tamper-proof records for compliance and forensic analysis.</p>
+        <div class="feature-hover"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security Flow Section -->
+  <section id="security" class="security-flow-section">
+    <div class="section-header">
+      <span class="section-badge">How It Works</span>
+      <h2>Authentication Flow</h2>
+      <p>Secure, seamless, and intelligent access control</p>
+    </div>
+    <div class="flow-container">
+      <div class="flow-step">
+        <div class="step-number">01</div>
+        <div class="step-icon"><i class="fas fa-sign-in-alt"></i></div>
+        <h3>User Login</h3>
+        <p>Credential verification with username and password validation</p>
+      </div>
+      <div class="flow-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step">
+        <div class="step-number">02</div>
+        <div class="step-icon"><i class="fas fa-fingerprint"></i></div>
+        <h3>Risk Analysis</h3>
+        <p>Behavioral pattern matching and risk score calculation</p>
+      </div>
+      <div class="flow-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step">
+        <div class="step-number">03</div>
+        <div class="step-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Anomaly Check</h3>
+        <p>Location, device, and time-based anomaly detection</p>
+      </div>
+      <div class="flow-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step">
+        <div class="step-number">04</div>
+        <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+        <h3>Access Grant</h3>
+        <p>Secure session creation with role-based permissions</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="about-content">
+      <div class="about-text">
+        <span class="section-badge">About The Project</span>
+        <h2>Database Normalization &<br>Security Architecture</h2>
+        <p>This system demonstrates advanced database design principles from Unnormalized form through 5NF, combined with real-world security implementations.</p>
+        <div class="about-features">
+          <div class="about-feature">
+            <i class="fas fa-database"></i>
+            <div>
+              <h4>Normalized Schema</h4>
+              <span>1NF through 5NF implementation</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-code-branch"></i>
+            <div>
+              <h4>Referential Integrity</h4>
+              <span>Foreign key constraints & relationships</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-key"></i>
+            <div>
+              <h4>Role-Based Access</h4>
+              <span>Granular permission control</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-chart-pie"></i>
+            <div>
+              <h4>Analytics Dashboard</h4>
+              <span>Real-time security metrics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="db-schema-card">
+          <div class="schema-header">
+            <i class="fas fa-project-diagram"></i>
+            <span>Schema Architecture</span>
+          </div>
+          <div class="schema-tables">
+            <div class="schema-table"><i class="fas fa-users"></i> User</div>
+            <div class="schema-table"><i class="fas fa-user-tag"></i> Role</div>
+            <div class="schema-table"><i class="fas fa-key"></i> Permission</div>
+            <div class="schema-table"><i class="fas fa-sign-in-alt"></i> Login Attempt</div>
+            <div class="schema-table"><i class="fas fa-exclamation-triangle"></i> Alert</div>
+            <div class="schema-table"><i class="fas fa-bell"></i> Notification</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Ready to Secure Your System?</h2>
+      <p>Access the dashboard to explore real-time security analytics and user management.</p>
+      <a href="index.html" class="btn-primary btn-large">
+        <i class="fas fa-rocket"></i> Launch Dashboard
+      </a>
+    </div>
+    <div class="cta-bg"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="landing-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <i class="fas fa-shield-alt"></i>
+        <span>Smart Authentication System</span>
+      </div>
+      <p class="footer-text">Advanced security platform for modern enterprises.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="index.html">Login</a>
+      </div>
+      <div class="footer-bottom">
+        <p> Smart Authentication System. Built for security.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>
+
